@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>A beautiful, customizable multi-step onboarding widget for Flutter.</strong><br>
-  Smooth page transitions, animated progress indicators, and flexible theming — zero dependencies.
+  Smooth page transitions, animated progress indicators, and flexible theming - zero dependencies.
 </p>
 
 <p align="center">
@@ -18,14 +18,14 @@
 
 ## Features
 
-- **Smooth animations** — Fade + slide transitions on every page change
-- **Animated progress bar** — Shows how far along the user is
-- **Expandable dot indicators** — Active dot stretches, tappable to jump
-- **Per-page theming** — Each page can have its own background, title, and description colors
-- **Image or icon** — Use any widget as the page hero, or a simple Material icon
-- **Customizable buttons** — Skip, back, next, and finish with custom text and styling
-- **Controller access** — Navigate programmatically with `OnboardingController`
-- **Zero dependencies** — Only depends on Flutter SDK
+- **Smooth animations** - Fade + slide transitions on every page change
+- **Animated progress bar** - Shows how far along the user is
+- **Expandable dot indicators** - Active dot stretches, tappable to jump
+- **Per-page theming** - Each page can have its own background, title, and description colors
+- **Image or icon** - Use any widget as the page hero, or a simple Material icon
+- **Customizable buttons** - Skip, back, next, and finish with custom text and styling
+- **Controller access** - Navigate programmatically with `OnboardingController`
+- **Zero dependencies** - Only depends on Flutter SDK
 
 ## Quick Start
 
@@ -124,4 +124,4 @@ See the [example app](example/) for a complete working demo with three themed pa
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License - see [LICENSE](LICENSE) for details.
